@@ -1,0 +1,26 @@
+{
+  "name": "@local/dsh-steam-game-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Steam 游戏保护：检测到 Steam 正在玩游戏时，拦截会结束游戏或 Steam 进程的命令。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
