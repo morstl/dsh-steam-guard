@@ -1,0 +1,4 @@
+- insert:
+    - id: steam-game-guard
+      name: '@local/dsh-steam-game-guard'
+      config: {}
