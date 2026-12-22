@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Steam 游戏保护",
+    "description": "检测到 Steam 正在玩游戏时，拦截可能结束游戏或 Steam 进程的命令，避免未保存的进度丢失。",
+    "detail": "docs/DETAIL.md"
+  }
+}
