@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Steam game guard",
+    "description": "While Steam is running a game, blocks shell commands that could terminate the game or Steam processes, protecting unsaved progress.",
+    "detail": "docs/DETAIL.md"
+  }
+}
